@@ -18,21 +18,10 @@ Welcome to the test2 wiki!
 </div>
 
 <div>
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="200" width="230">
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="200" width="230">
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="200" width="230">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="230">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="230">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="230">
 
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="200" width="230">
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="200" width="230">
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="200" width="230">
-
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="200" width="230">
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="200" width="230">
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="200" width="230">
-
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="200" width="230">
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="200" width="230">
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="200" width="230">
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 </div>
 
