@@ -14,14 +14,22 @@ Welcome to the test2 wiki!
 
 ## Materials
 <div>
-	The Door unlocker is setup so that when a person taps an access card on the RFID reader, the mechanism will unlock the door and allow the person to enter.<br><br>
-	To prevent unauthorized personnel from entering, after leaving the door unlocked for 5 seconds, the mechanism will once again trigger, lock the door, and light up the blue LED to indicate that the RFID reader is ready to detect access cards. <br><br><br>
+	Pretty much all of the components used here were items purchased from Amazon, and scavenged from the delivery boxes. The only things I did not buy on amazon were the wood to build the stand, the nuts and bolts to fasten them, and the single coat hanger, and some of the tools for wood working. <br><br><br>
 </div>
 
 <div>
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="250" width="230">
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="250" width="230">
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="250" width="230">
+
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="250" width="230">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="250" width="230">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="250" width="230">
+
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="250" width="230">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="250" width="230">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="250" width="230">
+
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br>
 </div>
