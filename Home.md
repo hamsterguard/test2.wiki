@@ -43,8 +43,13 @@ Or leave it empty and use the [link text itself].
 
 ### 1. [Raspberry Pi](http://amzn.to/2pZSVVA)
 
+.inactiveLink {
+   pointer-events: none;
+   cursor: default;
+}
+
 <div>
-  <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="340">
+  <img src="https://github.com/hamsterguard/test/blob/master/image/Rasp-1.jpg" width="340" title=“RedOutdoorweater” alt=“Our red outdoor sweaters are on sale now!” class="inactiveLink">
   <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="340">
 </div>
 
