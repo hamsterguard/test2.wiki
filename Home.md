@@ -1,6 +1,6 @@
 Welcome to the test2 wiki!
 
-[[#displayed text|##The Sequence of Operation]]
+[[#displayed text|https://github.com/hamsterguard/test2/wiki/Home/#1-raspberry-pi-amazon]]
 
 # **The Door Unlocker Project**
 
@@ -29,15 +29,20 @@ Welcome to the test2 wiki!
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="230">
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="230">
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="230">
-
-<br><br><br><br><br><br><br>
 </div>
 
 ***
 
 ## The Build Components
 
-
+# 1. Raspberry Pi [Amazon]
+<div>
+	This is the main component of the project, and the first item to setup in this build. A basic Raspberry Pi installation is required. You can follow the link below for suggestions on how to set it up, or alternatively, you can purchase a SD Card with the Pixel OS pre-installed [Amazon].
+	If your Raspberry Pi does not come with a wireless adaptor module, you can buy an external wireless adaptor here [Amazon] and set it up by following the instructions here [Link]
+	Ensure that your Raspberry Pi is functional before moving on as we will use the raspberry pi to test the next components. For this example, after completing the Raspberry Pi installation setup, we will be accessing the Pi via ssh, and therefore will not need the keyboard, mouse, or monitor.(See instructions for accessing your Raspberry Pi through ssh [Link]). 
+	For portability and testing, we used a usb battery charger to power the Raspberry Pi [ Amazon]. If this build is expected to be left on for most of the day, we recommend powering the Pi will a wall charger [amazon] or a high capacity battery charger around 100 000mah [Amazon]
+	Your Raspberry Pi will look like this, and the notice the empty GPIO pins [Pic] [Pic]
+</div>
 # test
 <h1>Responsive Flexbox table with Fallbackfghfhhhhhhhhhhhhhhhhhhhhhhggg:
 </h1>
