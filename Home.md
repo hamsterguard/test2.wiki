@@ -1,6 +1,6 @@
 Welcome to the test2 wiki!
 
-[[#displayed text|https://github.com/hamsterguard/test2/wiki/Home/#1-raspberry-pi-amazon]]
+[[#displayed text|#1-raspberry-pi-amazon]]
 
 # **The Door Unlocker Project**
 
