@@ -35,7 +35,13 @@ Welcome to the test2 wiki!
 
 ## The Build Components
 
-# 1. Raspberry Pi [Amazon]
+### 1. Raspberry Pi [Amazon]
+
+<div>
+  <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="350">
+  <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="350">
+</div>
+
 <div>
 	This is the main component of the project, and the first item to setup in this build. A basic Raspberry Pi installation is required. You can follow the link below for suggestions on how to set it up, or alternatively, you can purchase a SD Card with the Pixel OS pre-installed [Amazon].
 	If your Raspberry Pi does not come with a wireless adaptor module, you can buy an external wireless adaptor here [Amazon] and set it up by following the instructions here [Link]
@@ -43,6 +49,27 @@ Welcome to the test2 wiki!
 	For portability and testing, we used a usb battery charger to power the Raspberry Pi [ Amazon]. If this build is expected to be left on for most of the day, we recommend powering the Pi will a wall charger [amazon] or a high capacity battery charger around 100 000mah [Amazon]
 	Your Raspberry Pi will look like this, and the notice the empty GPIO pins [Pic] [Pic]
 </div>
+
+
+### 2. LED [Amazon]
+<div>
+	The LED will be used here as an indicator to let you know when the RFID reader is active and ready to read. See this tutorial on testing the LED on the Raspberry Pi [Link]. Connect the LED and a 110ohm resistor [Link] [amazon], in shown the arrangement below [Pic]. 
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # test
 <h1>Responsive Flexbox table with Fallbackfghfhhhhhhhhhhhhhhhhhhhhhhggg:
 </h1>
