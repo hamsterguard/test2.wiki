@@ -22,7 +22,15 @@ Welcome to the test2 wiki!
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="230">
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="230">
 
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="230">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="230">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="230">
+
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="230">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="230">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="230">
+
+<br><br><br><br><br><br><br>
 </div>
 
 ***
