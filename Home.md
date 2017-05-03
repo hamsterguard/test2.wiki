@@ -38,8 +38,8 @@ Welcome to the test2 wiki!
 ### 1. Raspberry Pi [Amazon]
 
 <div>
-  <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="330">
-  <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="330">
+  <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="340">
+  <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="340">
 </div>
 
 <div>
