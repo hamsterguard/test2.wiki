@@ -1,6 +1,6 @@
 Welcome to the test2 wiki!
 
-[[##The Sequence of Operation|displayed text]]
+[[#displayed text|##The Sequence of Operation]]
 
 # **The Door Unlocker Project**
 
