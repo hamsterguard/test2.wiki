@@ -41,7 +41,7 @@ Or leave it empty and use the [link text itself].
 
 ## The Build Components
 
-### 1. [Raspberry Pi](http://amzn.to/2pZSVVA)
+### 1. [Raspberry Pi](http://amzn.to/2p33SWt)
 
 .inactiveLink {
    pointer-events: none;
