@@ -17,11 +17,13 @@ This is the main component of the project, and the first item to setup in this b
 
 
 <div>
-  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/GPIO%203%20-%20v1.png" width="600" title=“GPIO Pins” alt=“Empty Set of GPIO”>
-  <img src="https://github.com/hamsterguard/test/blob/master/image/Rasp-1.jpg" height="180" >
+  <img src="https://github.com/hamsterguard/test/blob/master/image/Rasp-1.jpg" height="250" >
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/GPIO%203%20-%20v1.png" height="250" title=“GPIO Pins” alt=“Empty Set of GPIO”>
 </div>
 
-### 2. LED [Amazon]
+***
+
+### 2. [LED](http://amzn.to/2q5zLh9)
 
 <div>
   <img src="https://github.com/hamsterguard/test/blob/master/image/Led-1.jpg" height="180" width="340">
@@ -29,12 +31,13 @@ This is the main component of the project, and the first item to setup in this b
 </div>
 
 <div>
-	The LED will be used here as an indicator to let you know when the RFID reader is active and ready to read. See this tutorial on testing the LED on the Raspberry Pi [Link]. Connect the LED and a 110ohm resistor [Link] [amazon], in shown the arrangement below [Pic]. 
+	The LED will be used here as an indicator to let you know when the RFID reader is active and ready to read. The LED and resistor can be found in nearly any electronics shop, and it is included in most raspberry pi kits. It is not advisable to buy them by themselves, but if you happen to be missing some, you can look into buying [supplementary kits](http://amzn.to/2q5zLh9) to make up for it. You will probably be able to re-use some of the other parts in these kits for future projects. 
+See this tutorial on testing the LED on the Raspberry Pi [Link], and when you feel comfortable with using the LED, connect the LED and a 110ohm resistor [Link] [amazon], in shown the arrangement below [Pic]. 
 </div>
 
 <div>
-  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/GPIO%203%20-%20v1.png" width="600" title=“GPIO Pins” alt=“Empty Set of GPIO”>
-  <img src="https://github.com/hamsterguard/test/blob/master/image/LED_plug.jpg" height="180" width="340">
+  <img src="https://github.com/hamsterguard/test/blob/master/image/LED_plug.jpg" height="250">
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/GPIO%203%20-%20v1.png"  height="250" title=“GPIO Pins” alt=“Empty Set of GPIO”>
 </div>
 
 ### 3. RFID Reader [Amazon]
