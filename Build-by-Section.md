@@ -24,12 +24,17 @@ This is the main component of the project, and the first item to setup in this b
 ### 2. LED [Amazon]
 
 <div>
-  <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="340">
-  <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="180" width="340">
+  <img src="https://github.com/hamsterguard/test/blob/master/image/Led-1.jpg" height="180" width="340">
+  <img src="https://github.com/hamsterguard/test/blob/master/image/Resist-1.jpg" height="180" width="340">
 </div>
 
 <div>
 	The LED will be used here as an indicator to let you know when the RFID reader is active and ready to read. See this tutorial on testing the LED on the Raspberry Pi [Link]. Connect the LED and a 110ohm resistor [Link] [amazon], in shown the arrangement below [Pic]. 
+</div>
+
+<div>
+  <img src="https://github.com/StormPizza/Door-Unlocker/blob/master/images-videos/GPIO%203%20-%20v1.png" width="600" title=“GPIO Pins” alt=“Empty Set of GPIO”>
+  <img src="https://github.com/hamsterguard/test/blob/master/image/LED_plug.jpg" height="180" width="340">
 </div>
 
 ### 3. RFID Reader [Amazon]
